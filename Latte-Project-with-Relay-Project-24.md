@@ -94,27 +94,7 @@
 
 # 화면 시안
 
-### [라떼모아 시나리오 보러가기](#https://ovenapp.io/view/Ehe3Qpf2g51qSecvCtaTpq8deUFPlh78/5wbqh) 👈
-
-1. 회원 가입 화면
-<img src="https://user-images.githubusercontent.com/23303023/89015994-efab9580-d352-11ea-80b1-ba01f8fe6e46.png" width = "33%" />
-
-<img src="https://user-images.githubusercontent.com/23303023/89016660-0c949880-d354-11ea-96dd-c8c5ad16aee5.png" width = "33%" />
-
-
-2. 프로필 화면
-
-<img src="https://user-images.githubusercontent.com/23303023/89017032-ab20f980-d354-11ea-9fac-2f7edae3df06.png" width = "30%;" />
-<img src="https://user-images.githubusercontent.com/23303023/89017039-af4d1700-d354-11ea-9ba1-23e3f83feaa9.png" width = "30%;" />
-<img src="https://user-images.githubusercontent.com/23303023/89017048-b2e09e00-d354-11ea-86f8-de8cd08860ea.png" width = "30%;" />
-
-
-3. 채팅방 목록 화면
-<img src="https://user-images.githubusercontent.com/23303023/89017075-baa04280-d354-11ea-820d-e8be73a3eeaf.png" width = "33%;" />
-
-4. 동창 찾기 화면
-<img src="https://user-images.githubusercontent.com/23303023/89017308-1074ea80-d355-11ea-9291-91f5b87d7836.png" width = "33%;" />
-<img src="https://user-images.githubusercontent.com/23303023/89017317-14087180-d355-11ea-9a85-3db36932bc61.png" width = "33%;" />
+### [라떼모아 시나리오 보러가기](#https://ovenapp.io/view/Ehe3Qpf2g51qSecvCtaTpq8deUFPlh78/nTame) 👈
 
 # Reference
 
