@@ -93,6 +93,9 @@
 - 동창과 함께 라떼시절 이야기를 나누고 싶은 분
 
 # 화면 시안
+
+### [라떼모아 시나리오 보러가기](#https://ovenapp.io/view/Ehe3Qpf2g51qSecvCtaTpq8deUFPlh78/5wbqh) 👈
+
 1. 회원 가입 화면
 <img src="https://user-images.githubusercontent.com/23303023/89015994-efab9580-d352-11ea-80b1-ba01f8fe6e46.png" width = "33%" />
 
