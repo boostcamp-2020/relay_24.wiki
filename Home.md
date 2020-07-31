@@ -1,0 +1,127 @@
+# 모여라떼 
+> '다모아' 라떼의 동창 찾기 서비스
+
+# 서비스: 1:1 동창 메신저 서비스
+
+- SNS를 하지 않음
+- 동창에 대한 유대감이 강함
+- 라떼는 말이야.. 그 때 그시절의 얘기를 아무도 안들어줘서 쓸쓸하신 분
+
+# 화면구성
+
+1. 회원가입 화면 
+    1. 이름
+    2. 나이
+    3. 학교
+    4. 졸업년도
+    5. 지금 사는 지역
+    6. 사진 / 옛날 사진 업로드
+2. 친구목록 리스트
+    1. 친구 추가는 단방향 → 친구목록, 채팅방 따로 두기.
+    2. 양방향 → 친구목록과 채팅방 합치고 친구추가 당한(?) 페이지 필요.
+3. 1 : 1 채팅방
+    1. 프로필 사진
+    2. 대화
+
+ 4. 프로필 화면 그리고 설정 화면
+
+ 5. 채팅방 목록 화면
+ 6. 동창 찾는 화면
+   1. 기본값: 친구추천목록 화면
+2. 출신학교, 졸업년도, 사진,추가정보 입력하면 해당하는 동창의 정보를 보여 준다.
+
+# 핵심기능
+
+1. 채팅방 
+2. 프로필
+3. (챗봇)
+
+딥러닝 적용 기능
+
+- A 기능: 채팅 내용을 보고 사용자의 감정을 분석
+- B기능: 사진으로 동창 찾기 → 동창 찾는 화면
+- C기능: 동창들 중에서도 위치를 KNN을 이용해서 비슷한 지역에 있는 동창들 끼리 모아준다. → 회원가입이 끝나고 서버에서 처리하는 작업
+
+# 시나리오
+
+### 회원 가입 & 로그인
+
+1. 사용자는 [이름, 나이, 학교, 좋업년도, 현재 거주 지역, 프로필 사진, 옛날 사진] 등의 정보를 입력한 후 회원가입을 진행한다.
+2. 회원가입 한 아이디를 바탕으로 로그인한다.
+
+### 같은 학교 출신 친구 찾기
+
+1. 메인 페이지의 '친구 찾기' 탭을 클릭한다.
+2. 사용자는 자신의 출신 학교와 같은 학교를 졸업한 사용자들의 리스트를 추천 받는다.
+3. 추천 받은 리스트에서 본인이 원하는 친구에게 친구요청을 보낸다.
+4. 대상 친구가 수락한 경우 친구 관계가 된다.
+
+### 고향 친구 찾기
+
+1. 메인 페이지의 친구 찾기 탭을 클릭한다.
+2. 출신학교, 졸업년도, 사진,추가정보를 입력한다.
+3. 매칭되는 친구가 있는 경우 친구의 프로필 사진을 보여준다.
+4. 매칭되는 친구가 없는 경우 매칭되는 친구가 없다는 문구를 출력해준다.
+
+### 채**팅 목록**
+
+1. 메인 페이지의 '채팅 목록' 탭을 클릭하면 친구들의 프로필 리스트가 띄워진다.
+2. 친구 목록은 현재 거주지가 가까운 친구 순으로 출력된다. (C)
+3. 채팅을 원하는 친구의 프로필을 클릭하여 채팅방에 입장한다.
+
+### 채팅 기능
+
+1. 채팅방에 입장하면 채팅 기록, 채팅 입력칸, 나의 프로필, 상대방의 프로필을 보여준다.
+2. 상대방과 원하는 채팅을 주고받는다.
+3. 채팅 도중 채팅 내용을 통해 사용자의 기분을 분석하여 프로필 사진에 반영한다. (A + B)
+
+# 서비스 대상
+
+- 어렸을 적 동창, 친구들을 찾고 싶은 분
+- 내 주위에 동창이 살고 있는지 알고 싶은 분
+- 동창과 함께 라떼시절 이야기를 나누고 싶은 분
+
+# 화면 시안
+1. 회원 가입 화면
+<img src="https://user-images.githubusercontent.com/23303023/89015994-efab9580-d352-11ea-80b1-ba01f8fe6e46.png" width = "33%" />
+
+<img src="https://user-images.githubusercontent.com/23303023/89016660-0c949880-d354-11ea-96dd-c8c5ad16aee5.png" width = "33%" />
+
+
+2. 프로필 화면
+
+<img src="https://user-images.githubusercontent.com/23303023/89017032-ab20f980-d354-11ea-9fac-2f7edae3df06.png" width = "33%;" />
+<img src="https://user-images.githubusercontent.com/23303023/89017039-af4d1700-d354-11ea-9ba1-23e3f83feaa9.png" width = "33%;" />
+<img src="https://user-images.githubusercontent.com/23303023/89017048-b2e09e00-d354-11ea-86f8-de8cd08860ea.png" width = "33%;" />
+
+
+3. 채팅방 목록 화면
+<img src="https://user-images.githubusercontent.com/23303023/89017075-baa04280-d354-11ea-820d-e8be73a3eeaf.png" width = "33%;" />
+
+4. 동창 찾기 화면
+<img src="https://user-images.githubusercontent.com/23303023/89017308-1074ea80-d355-11ea-9291-91f5b87d7836.png" width = "33%;" />
+<img src="https://user-images.githubusercontent.com/23303023/89017317-14087180-d355-11ea-9a85-3db36932bc61.png" width = "33%;" />
+
+# Reference
+
+### 감정분석 API
+
+1. Google : [Natural language API](https://cloud.google.com/natural-language/docs/basics?hl=ko)
+
+- <method>
+<img src="https://user-images.githubusercontent.com/23303023/89017548-706b9100-d355-11ea-94c9-d146822417ea.png" width = "50%;" />
+
+
+- <API 요청>
+<img src="https://user-images.githubusercontent.com/23303023/89017557-73668180-d355-11ea-98dd-5761e7dade6f.png" width = "50%;" />
+
+- <API 응답>
+<img src="https://user-images.githubusercontent.com/23303023/89017564-76fa0880-d355-11ea-8284-7a70ee478160.png" width = "50%;" />
+
+- <응답 해석>
+<img src="" width = "50%;" />
+https://user-images.githubusercontent.com/23303023/89017574-79f4f900-d355-11ea-82c1-e2de4582c391.png
+2. ADAMS AI : [OPEN API - OM analysis api](https://www.adams.ai/apiPage;jsessionid=90EE2616E6296880ABD54DE3C820DE7A?OMAnalysis)
+
+<img src="" width = "50%;" />
+<img src="" width = "50%;" />
