@@ -101,9 +101,9 @@
 
 2. 프로필 화면
 
-<img src="https://user-images.githubusercontent.com/23303023/89017032-ab20f980-d354-11ea-9fac-2f7edae3df06.png" width = "33%;" />
-<img src="https://user-images.githubusercontent.com/23303023/89017039-af4d1700-d354-11ea-9ba1-23e3f83feaa9.png" width = "33%;" />
-<img src="https://user-images.githubusercontent.com/23303023/89017048-b2e09e00-d354-11ea-86f8-de8cd08860ea.png" width = "33%;" />
+<img src="https://user-images.githubusercontent.com/23303023/89017032-ab20f980-d354-11ea-9fac-2f7edae3df06.png" width = "30%;" />
+<img src="https://user-images.githubusercontent.com/23303023/89017039-af4d1700-d354-11ea-9ba1-23e3f83feaa9.png" width = "30%;" />
+<img src="https://user-images.githubusercontent.com/23303023/89017048-b2e09e00-d354-11ea-86f8-de8cd08860ea.png" width = "30%;" />
 
 
 3. 채팅방 목록 화면
@@ -168,9 +168,9 @@
 
             ```json
             {
-                "faceId": "c5c24a82-6845-4031-9d5d-978df9175426",
-                "largeFaceListId": "sample_list",
-                "mode": "matchPerson"
+              "faceId": "c5c24a82-6845-4031-9d5d-978df9175426",
+              "largeFaceListId": "sample_list",
+              "mode": "matchPerson"
             }
             ```
 
@@ -182,10 +182,10 @@
 
             ```json
             [
-                {
-                    "persistedFaceId" : "015839fb-fbd9-4f79-ace9-7675fc2f1dd9",
-                    "confidence" : 0.82
-                },
-                ...
+              {
+                "persistedFaceId" : "015839fb-fbd9-4f79-ace9-7675fc2f1dd9",
+                "confidence" : 0.82
+              },
+              ...
             ]
             ```
